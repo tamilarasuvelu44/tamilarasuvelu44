@@ -1,16 +1,71 @@
-## Hi there 👋
+<!-- 🔥 Animated Header -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF8C00,100:FF5F1F&height=220&section=header&text=Tamilarasu%20V&fontSize=45&fontColor=ffffff&animation=fadeIn"/>
 
-<!--
-**tamilarasuvelu44/tamilarasuvelu44** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!-- ⚡ Typing Animation -->
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?size=28&duration=3000&color=FF8C00&center=true&vCenter=true&width=700&lines=AI+%26+Data+Science+Student;Full+Stack+Developer+in+Progress;LeetCode+Problem+Solver;Building+Projects+That+Matter🚀" />
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+
+<img align="right" width="320" src="https://user-images.githubusercontent.com/74038190/221352989-518609ab-b4d1-459e-929f-a08cd2bd9b3c.gif"/>
+
+- 🎓 AI & DS Student  
+- 💡 Passionate about problem solving & development  
+- 🚀 Building real-world projects  
+- 📈 Focused on consistency & growth  
+
+---
+
+## 🔗 Connect With Me
+
+<p align="center">
+  <a href="https://leetcode.com/tamilarasuvelu44/">
+    <img src="https://img.shields.io/badge/LeetCode-FF8C00?style=for-the-badge&logo=leetcode&logoColor=white"/>
+  </a>
+  <a href="https://github.com/tamilarasuvelu44">
+    <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github"/>
+  </a>
+  <a href="https://linkedin.com/in/tamilarasu-v-608244382">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
+  </a>
+</p>
+
+---
+
+## ⚡ Tech Stack
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=html,css,js,python,c,typescript,react,nodejs,express,mongodb,mysql,git,figma,vscode" />
+</p>
+
+---
+---
+
+## 🧠 LeetCode Progress
+
+<p align="center">
+  <a href="https://leetcode.com/tamilarasuvelu44/">
+    <img src="https://leetcard.jacoblin.cool/Subas_mk?theme=dark&ext=activity" />
+  </a>
+</p>
+
+---
+
+## 🏆 Achievements (Updating...)
+
+- 🚀 Consistently solving problems on LeetCode  
+- 💻 Building full stack projects  
+- 📈 Improving DSA & development daily  
+
+---
+
+
+
+
+---
+
+<!-- 🔥 Footer -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF5F1F,100:FF8C00&height=120&section=footer"/>
